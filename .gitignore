@@ -1,0 +1,31 @@
+# Virtual environment
+.venv/
+venv/
+
+# Scan output — never push target data
+specter-output/
+
+# Config with API keys
+~/.specter/config.yaml
+
+# Python artifacts
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Temp files
+/tmp/specter_*
+*.swp
+*.swo
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
